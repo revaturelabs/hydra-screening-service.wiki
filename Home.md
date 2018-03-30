@@ -1,5 +1,5 @@
 # Hydra-screening-service
-This service is responsible for managing a screening. A screening is an interview session for a potential associate. It is the most complex service and contains the largest area of functionality. A screening bean is as follows:
+This service is responsible for managing a screening. A screening is an interview session for a potential associate. It is the most complex service and contains the largest area of functionality. The screening bean is as follows:
 
 * Screening
   * Integer screeningId
