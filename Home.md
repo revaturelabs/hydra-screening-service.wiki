@@ -14,7 +14,7 @@ This service is responsible for managing a screening. A screening is an intervie
   * Date endDateTime
   * Boolean softSkillsVerdict
 
-## Issues with testing
+## Issues
 Swagger has been commented out to allow tests to pass since Swagger is interfering with loading ApplicationContext. Suggested solution is to mock the desired Swagger beans using Mockito or a similar mocking framework.
 
 ## For further iterations
